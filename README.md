@@ -6,53 +6,53 @@ The system utilizes the KDD intrusion detection dataset, applies Mutual Informat
 
 🎯 Objectives
 
-Design a scalable intrusion detection system for IoT environments
+-Design a scalable intrusion detection system for IoT environments
 
-Perform multi-class classification of network attacks
+-Perform multi-class classification of network attacks
 
-Reduce feature dimensionality using Mutual Information
+-Reduce feature dimensionality using Mutual Information
 
-Apply deep learning models (CNN, LSTM, CNN-LSTM)
+-Apply deep learning models (CNN, LSTM, CNN-LSTM)
 
-Evaluate model performance against traditional ML approaches
+-Evaluate model performance against traditional ML approaches
 
 🛠️ Technologies & Tools
 
-Programming Language: Python
+-Programming Language: Python
 
-Deep Learning Frameworks: TensorFlow, Keras
+-Deep Learning Frameworks: TensorFlow, Keras
 
-Machine Learning: Scikit-learn
+-Machine Learning: Scikit-learn
 
-Models Implemented: CNN, LSTM, CNN-LSTM
+-Models Implemented: CNN, LSTM, CNN-LSTM
 
-Feature Selection: Mutual Information
+-Feature Selection: Mutual Information
 
-Dataset: KDD Network Intrusion Dataset
+-Dataset: KDD Network Intrusion Dataset
 
-Environment: Anaconda, Python IDLE
+-Environment: Anaconda, Python IDLE
 
 ⚙️ Methodology
 
-Data preprocessing and normalization
+-Data preprocessing and normalization
 
-Feature selection using Mutual Information
+-Feature selection using Mutual Information
 
-Baseline machine learning model training
+-Baseline machine learning model training
 
-Deep learning model development
+-Deep learning model development
 
-Multi-class attack classification
+-Multi-class attack classification
 
-Model evaluation and performance comparison
+-Model evaluation and performance comparison
 
 📊 Results & Insights
 
-Deep learning models outperformed traditional ML algorithms
+-Deep learning models outperformed traditional ML algorithms
 
-CNN-LSTM architecture demonstrated improved detection of sequential attack patterns
+-CNN-LSTM architecture demonstrated improved detection of sequential attack patterns
 
-The framework effectively detected both known and anomalous cyber-attacks
+-The framework effectively detected both known and anomalous cyber-attacks
 
 📁 Project Artifacts
 
